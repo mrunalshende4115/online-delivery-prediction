@@ -1,0 +1,20 @@
+# Ignore model files
+*.pkl
+*.h5
+
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore environment folders
+ml-env/
+lambda_layer/
+env/
+venv/
+
+# Ignore zip files
+*.zip
+
+# Ignore Python cache
+__pycache__/
+*.pyc
